@@ -30,3 +30,6 @@ Nerofea — nerofea.official@gmail.com
 
 ## License
 See the existing LICENSE file if present. Third-party and network-specific terms must be reviewed separately.
+
+## Local development prototype
+See [API and CLI usage](docs/API_CLI.md). Initial executable components and local tests are available; competition-specific target integration remains incomplete.

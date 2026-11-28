@@ -1,0 +1,14 @@
+# Local credentials and build artifacts
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+node_modules/
+target/
+build/
+dist/
+.gradle/
+local.properties
+__pycache__/
+.DS_Store
